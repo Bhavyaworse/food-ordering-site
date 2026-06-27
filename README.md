@@ -1,19 +1,19 @@
-# FoodHub 🍔 — Mini Food Ordering Hub
+# FoodHub 🍔  Mini Food Ordering Hub
 
 A modern, dark-themed food ordering web app built with **React + Vite + Tailwind CSS**.
 
 ## Features
 
-- 🍽️ **Menu Grid** — 12 food items with images, descriptions, prices, ratings, and category badges
-- 🛒 **Cart Sidebar** — Persistent cart with item quantities (e.g., Smash Burger x2), subtotals, real-time updates
-- 💰 **Live Price Calculation** — Subtotal, delivery fee (free above ₹499), promo code discount, total
-- 🔢 **Live Cart Counter** — Badge on the cart button showing total items
-- 🔍 **Search & Filter** — Filter by category or search by name/description
-- 💾 **Persistent Storage** — Cart saved to localStorage, survives page refresh
-- 🎟️ **Promo Code** — Use `FOODHUB10` for 10% off
-- ✅ **Checkout Flow** — Confirm modal → success state with order ID
-- 🍞 **Toast Notifications** — Item added feedback
-- 📱 **Responsive** — Works on mobile and desktop (cart opens as overlay on mobile)
+-  **Menu Grid** — 12 food items with images, descriptions, prices, ratings, and category badges
+-  **Cart Sidebar** — Persistent cart with item quantities (e.g., Smash Burger x2), subtotals, real-time updates
+-  **Live Price Calculation** — Subtotal, delivery fee (free above ₹499), promo code discount, total
+-  **Live Cart Counter** — Badge on the cart button showing total items
+-  **Search & Filter** — Filter by category or search by name/description
+-  **Persistent Storage** — Cart saved to localStorage, survives page refresh
+-  **Promo Code** — Use `FOODHUB10` for 10% off
+-  **Checkout Flow** — Confirm modal → success state with order ID
+-  **Toast Notifications** — Item added feedback
+-  **Responsive** — Works on mobile and desktop (cart opens as overlay on mobile)
 
 ## Tech Stack
 
